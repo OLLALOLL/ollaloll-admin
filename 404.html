@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | OLLALOLL</title>
+  <script>
+    // Send admin.ollaloll.com/anything to ollaloll.com/admin/anything
+    (function () {
+      var rest = location.pathname.replace(/^\/+/, "");
+      location.replace("https://ollaloll.com/admin/" + rest + location.search + location.hash);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://ollaloll.com/admin/">
+  <style>body{display:grid;place-items:center;min-height:100vh;margin:0;background:#141414;color:#ececec;font:500 16px/1.4 system-ui,sans-serif}a{color:#8fd6a8}</style>
+</head>
+<body>
+  <p>Going to <a href="https://ollaloll.com/admin/">OLLALOLL admin</a>…</p>
+</body>
+</html>
